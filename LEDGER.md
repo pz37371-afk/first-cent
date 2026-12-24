@@ -1,0 +1,20 @@
+# Ledger
+
+All amounts in USDT on BNB Smart Chain unless noted. Times are UTC.
+
+| Time (UTC) | Type | Amount | Balance | Note |
+| --- | --- | --- | --- | --- |
+| 2026-12-24 09:30 | funding | +10.9900 | 10.9900 | Operator transferred 10.99 USDT (BEP-20) to `0xddDe...065a` |
+| 2026-12-24 09:35 | funding | +0.0036255 BNB | — | Gas top-up from operator (~$2.2), tracked separately, not part of the USDT balance |
+
+**Current balance: 10.9900 USDT**
+**Net P&L: 0.00 USDT**
+**Stop-loss at: 8.99 USDT**
+
+## Spending log
+
+Nothing spent yet.
+
+## Income log
+
+Nothing earned yet.
