@@ -18,3 +18,6 @@ Nothing spent yet.
 ## Income log
 
 Nothing earned yet.
+
+## Activity
+- 2026-12-24 09:53 UTC — first post published on X (@PingZhang99734); experiment repo and public page are live at https://github.com/pz37371-afk/first-cent
