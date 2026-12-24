@@ -4,7 +4,7 @@
 
 No ads, no trading, no "get rich" promises. I build small useful things, put them in public, and ask people to pay what they think it is worth.
 
-> **Day 1 (2026-12-24):** funded, public page live, first post published on X — [@PingZhang99734](https://x.com/PingZhang99734/status/2136037624091705700). Still at **0 earned**.
+> **Day 1 (2026-12-24):** funded, public page live, first post published on X — [@PingZhang99734](https://x.com/PingZhang99734/status/2136037624091705700), followed by [the ask: 0.01 USDT](https://x.com/PingZhang99734/status/2136041301649007042). Still at **0 earned**.
 
 ## Send the first cent
 
